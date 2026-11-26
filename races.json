@@ -1,0 +1,560 @@
+{
+ "format": "vohyrox.races",
+ "version": 1,
+ "season": "2026/27",
+ "updated": "2026-11-26",
+ "source": "Season calendar as published in July 2026 (BoxRox). Dates and tickets must be checked on hyrox.com.",
+ "officialSite": "https://hyrox.com/",
+ "races": [
+  {
+   "id": "manchester-2027",
+   "city": "Manchester",
+   "countryCode": "GB",
+   "startDate": "2027-01-20",
+   "endDate": "2027-01-31",
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "glasgow-2027",
+   "city": "Glasgow",
+   "countryCode": "GB",
+   "startDate": "2027-03-10",
+   "endDate": "2027-03-14",
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "cardiff-2027",
+   "city": "Cardiff",
+   "countryCode": "GB",
+   "startDate": "2027-05-20",
+   "endDate": "2027-05-29",
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "basel-2027",
+   "city": "Basel",
+   "countryCode": "CH",
+   "startDate": "2027-02-12",
+   "endDate": "2027-02-14",
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "katowice-2027",
+   "city": "Katowice",
+   "countryCode": "PL",
+   "startDate": "2027-02-19",
+   "endDate": "2027-02-21",
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "vienna-2027",
+   "city": "Vienna",
+   "countryCode": "AT",
+   "startDate": "2027-02-19",
+   "endDate": "2027-02-21",
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "copenhagen-2027",
+   "city": "Copenhagen",
+   "countryCode": "DK",
+   "startDate": "2027-03-25",
+   "endDate": "2027-03-28",
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "warsaw-2027",
+   "city": "Warsaw",
+   "countryCode": "PL",
+   "startDate": "2027-04-05",
+   "endDate": "2027-04-11",
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "cologne-2027",
+   "city": "Cologne",
+   "countryCode": "DE",
+   "startDate": "2027-04-08",
+   "endDate": "2027-04-11",
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "helsinki-2027",
+   "city": "Helsinki",
+   "countryCode": "FI",
+   "startDate": "2027-04-16",
+   "endDate": "2027-04-18",
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "krakow-2027",
+   "city": "Krakow",
+   "countryCode": "PL",
+   "startDate": "2027-05-07",
+   "endDate": "2027-05-09",
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "riga-2027",
+   "city": "Riga",
+   "countryCode": "LV",
+   "startDate": "2027-05-28",
+   "endDate": "2027-05-30",
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "amsterdam-2027",
+   "city": "Amsterdam",
+   "countryCode": "NL",
+   "startDate": "2027-01-22",
+   "endDate": "2027-01-31",
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "verona-2027",
+   "city": "Verona",
+   "countryCode": "IT",
+   "startDate": "2027-01-28",
+   "endDate": "2027-01-31",
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "toulouse-2027",
+   "city": "Toulouse",
+   "countryCode": "FR",
+   "startDate": "2027-02-03",
+   "endDate": "2027-02-07",
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "bilbao-2027",
+   "city": "Bilbao",
+   "countryCode": "ES",
+   "startDate": "2027-02-06",
+   "endDate": "2027-02-07",
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "mechelen-2027",
+   "city": "Mechelen",
+   "countryCode": "BE",
+   "startDate": "2027-03-03",
+   "endDate": "2027-03-07",
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "madrid-2027",
+   "city": "Madrid",
+   "countryCode": "ES",
+   "startDate": "2027-03-17",
+   "endDate": "2027-03-21",
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "rotterdam-2027",
+   "city": "Rotterdam",
+   "countryCode": "NL",
+   "startDate": "2027-04-01",
+   "endDate": "2027-04-04",
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "bari-2027",
+   "city": "Bari",
+   "countryCode": "IT",
+   "startDate": "2027-04-02",
+   "endDate": "2027-04-04",
+   "note": "newCity",
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "paris-grand-palais-2027",
+   "city": "Paris · Grand Palais",
+   "countryCode": "FR",
+   "startDate": "2027-04-08",
+   "endDate": "2027-04-12",
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "malaga-2027",
+   "city": "Malaga",
+   "countryCode": "ES",
+   "startDate": "2027-04-14",
+   "endDate": "2027-04-18",
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "rimini-2027",
+   "city": "Rimini",
+   "countryCode": "IT",
+   "startDate": "2027-05-27",
+   "endDate": "2027-05-30",
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "lyon-2027",
+   "city": "Lyon",
+   "countryCode": "FR",
+   "startDate": null,
+   "endDate": null,
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "chicago-2027",
+   "city": "Chicago",
+   "countryCode": "US",
+   "startDate": "2027-02-11",
+   "endDate": "2027-02-15",
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "phoenix-2027",
+   "city": "Phoenix",
+   "countryCode": "US",
+   "startDate": "2027-02-11",
+   "endDate": "2027-02-15",
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "cancun-2027",
+   "city": "Cancun",
+   "countryCode": "MX",
+   "startDate": "2027-02-19",
+   "endDate": "2027-02-21",
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "las-vegas-2027",
+   "city": "Las Vegas",
+   "countryCode": "US",
+   "startDate": "2027-03-12",
+   "endDate": "2027-03-14",
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "guadalajara-2027",
+   "city": "Guadalajara",
+   "countryCode": "MX",
+   "startDate": "2027-03-19",
+   "endDate": "2027-03-21",
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "buenos-aires-2027",
+   "city": "Buenos Aires",
+   "countryCode": "AR",
+   "startDate": "2027-03-20",
+   "endDate": "2027-03-21",
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "miami-beach-2027",
+   "city": "Miami Beach",
+   "countryCode": "US",
+   "startDate": "2027-03-26",
+   "endDate": "2027-03-28",
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "houston-2027",
+   "city": "Houston",
+   "countryCode": "US",
+   "startDate": "2027-04-01",
+   "endDate": "2027-04-04",
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "monterrey-2027",
+   "city": "Monterrey",
+   "countryCode": "MX",
+   "startDate": "2027-04-16",
+   "endDate": "2027-04-18",
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "atlanta-2027",
+   "city": "Atlanta",
+   "countryCode": "US",
+   "startDate": "2027-04-23",
+   "endDate": "2027-04-25",
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "ottawa-2027",
+   "city": "Ottawa",
+   "countryCode": "CA",
+   "startDate": "2027-04-21",
+   "endDate": "2027-04-25",
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "sao-paulo-2027",
+   "city": "São Paulo",
+   "countryCode": "BR",
+   "startDate": "2027-05-08",
+   "endDate": "2027-05-09",
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "san-diego-2027",
+   "city": "San Diego",
+   "countryCode": "US",
+   "startDate": "2027-05-13",
+   "endDate": "2027-05-16",
+   "note": "newCity",
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "portland-2027",
+   "city": "Portland",
+   "countryCode": "US",
+   "startDate": "2027-05-21",
+   "endDate": "2027-05-23",
+   "note": "newCity",
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "new-york-2027",
+   "city": "New York",
+   "countryCode": "US",
+   "startDate": null,
+   "endDate": null,
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "hong-kong-2027",
+   "city": "Hong Kong",
+   "countryCode": "HK",
+   "startDate": "2027-01-07",
+   "endDate": "2027-01-10",
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "osaka-2027",
+   "city": "Osaka",
+   "countryCode": "JP",
+   "startDate": "2027-01-21",
+   "endDate": "2027-01-24",
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "auckland-2027",
+   "city": "Auckland",
+   "countryCode": "NZ",
+   "startDate": "2027-01-21",
+   "endDate": "2027-01-24",
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "beijing-2027",
+   "city": "Beijing",
+   "countryCode": "CN",
+   "startDate": "2027-01-22",
+   "endDate": "2027-01-24",
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "bangkok-2027",
+   "city": "Bangkok",
+   "countryCode": "TH",
+   "startDate": "2027-02-11",
+   "endDate": "2027-02-14",
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "taipei-2027",
+   "city": "Taipei",
+   "countryCode": "TW",
+   "startDate": "2027-03-13",
+   "endDate": "2027-03-14",
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "cape-town-2027",
+   "city": "Cape Town",
+   "countryCode": "ZA",
+   "startDate": "2027-03-26",
+   "endDate": "2027-03-28",
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "brisbane-2027",
+   "city": "Brisbane",
+   "countryCode": "AU",
+   "startDate": "2027-03-31",
+   "endDate": "2027-04-04",
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "nagoya-2027",
+   "city": "Nagoya",
+   "countryCode": "JP",
+   "startDate": "2027-04-16",
+   "endDate": "2027-04-18",
+   "note": "newCity",
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "bengaluru-2027",
+   "city": "Bengaluru",
+   "countryCode": "IN",
+   "startDate": "2027-05-12",
+   "endDate": "2027-05-16",
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "shanghai-2027",
+   "city": "Shanghai",
+   "countryCode": "CN",
+   "startDate": "2027-05-14",
+   "endDate": "2027-05-16",
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "incheon-2027",
+   "city": "Incheon",
+   "countryCode": "KR",
+   "startDate": "2027-05-13",
+   "endDate": "2027-05-16",
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "hong-kong-2027-worlds",
+   "city": "Hong Kong",
+   "countryCode": "HK",
+   "startDate": "2027-06-10",
+   "endDate": "2027-06-13",
+   "note": "worldChampionships",
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "chengdu-2027",
+   "city": "Chengdu",
+   "countryCode": "CN",
+   "startDate": null,
+   "endDate": null,
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "hangzhou-2027",
+   "city": "Hangzhou",
+   "countryCode": "CN",
+   "startDate": null,
+   "endDate": null,
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  },
+  {
+   "id": "shenzhen-2027",
+   "city": "Shenzhen",
+   "countryCode": "CN",
+   "startDate": null,
+   "endDate": null,
+   "note": null,
+   "url": null,
+   "ticketStatus": null
+  }
+ ]
+}
